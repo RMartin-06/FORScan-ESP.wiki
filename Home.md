@@ -1,4 +1,4 @@
-# ¡Te damos la bienvenida a la wiki!
+## ¡Te damos la bienvenida a la wiki!
 
 Aquí, podrás encontrar todas las funciones ocultas que puedes activar en tu vehículo con la marca del óvalo (For...).
 
