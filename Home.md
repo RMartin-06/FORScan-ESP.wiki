@@ -11,9 +11,18 @@ Para empezar, tienes que tener descargado el programa (descárgalo pulsando [aqu
 Obviamente necesitarás un cable OBD2 (compra [aquí](https://amzn.to/3AWOOQ0) ) y un vehículo de la marca del óvalo (For...).
 
 Cuando ya lo tengas todo preparado, tienes que saber que tienes dos modos de programación:
-1. Click & write (Recomendado)
+1. Click & Write (Recomendado)
 > Este es el modo recomendado ya que sólo es ir seleccionando y escribiendo en el vehículo. Además, tiene menor riesgo de cagarla.
 2. Formato AsBuilt
 > Este modo es más avanzado, ya que es ir cambiando numeritos dentro de los módulos de nuestro vehículo. Tiene más riesgo de equivocación y recomendamos ir haciendo fotos antes de escribir nada.
 
-Después de saber los modos de programación, selecciona que quieres usar:
+Después de saber los modos de programación, selecciona tu vehículo:
+***
+* Ka
+* Focus
+* Mondeo
+* B-Max
+* C-Max
+* S-Max
+* Galaxy
+* 
