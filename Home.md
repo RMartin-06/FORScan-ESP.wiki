@@ -1,6 +1,6 @@
 ## ¡Te damos la bienvenida a la wiki!
 
-Aquí, podrás encontrar todas las funciones ocultas que puedes activar en tu vehículo con la marca del óvalo (For...).
+Aquí, podrás encontrar todas las funciones ocultas que puedes activar en tu vehículo con la marca del óvalo (For...) a partir de 2015 apróx.
 
 Si necesitas más ayuda, entra en nuestro telegram: https://t.me/amantes_ford
 
@@ -16,13 +16,26 @@ Cuando ya lo tengas todo preparado, tienes que saber que tienes dos modos de pro
 2. Formato AsBuilt
 > Este modo es más avanzado, ya que es ir cambiando numeritos dentro de los módulos de nuestro vehículo. Tiene más riesgo de equivocación y recomendamos ir haciendo fotos antes de escribir nada.
 
-# Selecciona tu vehículo:
+# Selecciona tu vehículo
 
 * Ka
+* Fiesta
 * Focus
 * Mondeo
 * B-Max
 * C-Max
 * S-Max
 * Galaxy
-* 
+* EcoSport
+* Puma
+* Kuga
+* Capri (Eléctrico)
+* Edge
+* Explorer
+* Explorer (Eléctrico)
+* Mustang
+* Mustang Mach-E (Eléctrico)
+* Courier
+* Connect
+* Custom
+* Transit
