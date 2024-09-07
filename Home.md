@@ -16,8 +16,8 @@ Cuando ya lo tengas todo preparado, tienes que saber que tienes dos modos de pro
 2. Formato AsBuilt
 > Este modo es más avanzado, ya que es ir cambiando numeritos dentro de los módulos de nuestro vehículo. Tiene más riesgo de equivocación y recomendamos ir haciendo fotos antes de escribir nada.
 
-Después de saber los modos de programación, selecciona tu vehículo:
-***
+# Selecciona tu vehículo:
+
 * Ka
 * Focus
 * Mondeo
