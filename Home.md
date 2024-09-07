@@ -18,7 +18,7 @@ Cuando ya lo tengas todo preparado, tienes que saber que tienes dos modos de pro
 
 # Selecciona tu vehículo
 
-* Ka
+* [Ka](https://github.com/RMartin-06/FORScan-ESP/wiki/KA)
 * Fiesta
 * Focus
 * Mondeo
