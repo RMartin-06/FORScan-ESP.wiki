@@ -1,4 +1,4 @@
-* [Inicio]([Ka](https://github.com/RMartin-06/FORScan-ESP/wiki))
+* [Inicio](https://github.com/RMartin-06/FORScan-ESP/wiki)
 * [Ka](https://github.com/RMartin-06/FORScan-ESP/wiki/KA)
 * Fiesta
 * Focus
