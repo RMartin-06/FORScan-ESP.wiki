@@ -8,7 +8,7 @@ Y si nos quieres donar, aquí tienes nuestro PayPal: https://paypal.me/rmartingo
 
 ##  ¡Empezamos!
 Para empezar, tienes que tener descargado el programa (descárgalo pulsando [aquí](https://forscan.org/download.html) ). A continuación, necesitarás una licencia que puedes conseguir en la misma web.
-Obviamente necesitarás un cable OBD2 (compra [aquí](https://amzn.eu/d/dD0eVFp) ) y un vehículo de la marca del óvalo (For...).
+Obviamente necesitarás un cable OBD2 (compra [aquí](https://amzn.to/3AWOOQ0) ) y un vehículo de la marca del óvalo (For...).
 
 Cuando ya lo tengas todo preparado, tienes que saber que tienes dos modos de programación:
 1. AsBuilt
